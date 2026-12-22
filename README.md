@@ -15,6 +15,11 @@ Modular ESP32-S3 access control system featuring MIFARE Classic RFID (read/write
   - `[*]` Exit
 - **Auto-Lock:** Automatically re-locks 3 seconds after unlocking.
 
+## Roadmap
+- [x] **Phase 1 — RFID (`rfid_mgr.h`):** MFRC522 SPI setup, card UID reading, Block 4 auth/read/write.
+- [x] **Phase 2 — Keypad & NVS (`keypad_mgr.h`, `auth_mgr.h`):** 4×4 matrix keypad, persistent user/admin passwords in NVS, Admin Mode (change password, authorize/de-authorize RFID tags), and auto-lock.
+- [ ] **Phase 3 — Sensors, LCD & Alarm:** LDR + PIR (Day/Night/Both arming modes), I2C LCD status display, and wrong-password alarm.
+
 ## Hardware & Pinout (`freenove_esp32_s3_wroom`)
 Pins are chosen to avoid conflicts with Camera and OPI PSRAM for future integration:
 

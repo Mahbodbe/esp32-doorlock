@@ -4,7 +4,7 @@ Modular ESP32-S3 access control system featuring MIFARE Classic RFID (read/write
 
 > **Background / Migration:** This project evolved from my earlier AVR (ATmega32) prototype ([Mahbodbe/DoorLock](https://github.com/Mahbodbe/DoorLock)), redesigned and rewritten in modular C++ for ESP32-S3 with NVS storage and non-blocking state management.
 
-![ESP32-S3 DoorLock Hardware Setup](docs/setup.jpg)
+![ESP32-S3 DoorLock Hardware Setup (red LED used in place of the buzzer in the photo)](docs/setup.jpg)
 
 ### Serial Monitor Demos
 | RFID & Lock | Admin Mode | Arming Modes |

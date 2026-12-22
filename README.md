@@ -6,6 +6,11 @@ Modular ESP32-S3 access control system featuring MIFARE Classic RFID (read/write
 
 ![ESP32-S3 DoorLock Hardware Setup](docs/setup.jpg)
 
+### Serial Monitor Demos
+| RFID & Lock | Admin Mode | Arming Modes |
+| :---: | :---: | :---: |
+| ![RFID](docs/demo_rfid.png) | ![Admin](docs/demo_admin.png) | ![Arm](docs/demo_arm.png) |
+
 ## Features
 - **MFRC522 RFID (`rfid_mgr.h`):** Non-blocking card detection, MIFARE Classic Block 4 authentication, read, write, and revocation.
 - **4×4 Keypad (`keypad_mgr.h`):** Non-blocking matrix scanning (`*` clear, `#` submit).
